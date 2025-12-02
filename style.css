@@ -1,0 +1,85 @@
+/* تنسيق عام للصفحة */
+body {
+    font-family: Arial, sans-serif; /* نوع الخط */
+    background-color: #f4f4f4;       /* لون خلفية الصفحة (رمادي فاتح) */
+    margin: 0;
+    padding: 0;
+    text-align: center;              /* جعل النصوص في الوسط */
+}
+
+/* تنسيق رأس الصفحة */
+header {
+    background-color: #2c3e50;       /* لون خلفية الرأس (كحلي) */
+    color: white;                    /* لون النص (أبيض) */
+    padding: 20px 0;
+}
+
+/* تنسيق قائمة التنقل */
+nav {
+    background-color: #34495e;       /* لون خلفية القائمة */
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;           /* إزالة النقاط من القائمة */
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;                 /* جعل القائمة أفقية بجانب بعض */
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;                    /* لون الروابط */
+    text-decoration: none;           /* إزالة الخط تحت الروابط */
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #f1c40f;                  /* تغيير اللون عند مرور الفأرة (أصفر) */
+}
+
+/* تنسيق منطقة المحتوى */
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;                      /* عرض المحتوى 80% من الشاشة */
+    border-radius: 8px;              /* حواف دائرية قليلاً */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* ظل خفيف للصندوق */
+}
+
+/* تنسيق النماذج والأزرار (لصفحة التواصل) */
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #27ae60;       /* لون الزر (أخضر) */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #2ecc71;       /* لون الزر عند مرور الفأرة */
+}
+
+/* تنسيق التذييل (أسفل الصفحة) */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 0;
+    position: fixed;                 /* تثبيت التذييل */
+    bottom: 0;
+    width: 100%;
+}
